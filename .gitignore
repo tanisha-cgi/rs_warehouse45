@@ -1,0 +1,38 @@
+# Build output
+bin/
+obj/
+out/
+
+# User and IDE
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated files
+*.dll
+*.cache
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+*.generated.cs
+AssemblyInfo.*
+GlobalUsings.*
+staticwebassets.*

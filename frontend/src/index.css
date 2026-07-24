@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  background: #f5f7fa;
+  color: #16304a;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
